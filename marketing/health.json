@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-04T07:21+01:00",
+ "checked_at": "2026-12-05T15:42+01:00",
  "summary": "24 OK, 3 WARN, 0 FAIL",
  "checks": [
   {
@@ -60,17 +60,17 @@
   {
    "status": "OK",
    "check": "Gumroad Trading Journal AI",
-   "detail": "HTTP 200, 37089 byte"
+   "detail": "HTTP 200, 37126 byte"
   },
   {
    "status": "OK",
    "check": "Gumroad Prop Firm Manager",
-   "detail": "HTTP 200, 39644 byte"
+   "detail": "HTTP 200, 39679 byte"
   },
   {
    "status": "OK",
    "check": "Gumroad Bundle",
-   "detail": "HTTP 200, 28813 byte"
+   "detail": "HTTP 200, 28850 byte"
   },
   {
    "status": "OK",
