@@ -1,11 +1,11 @@
 {
- "checked_at": "2026-12-06T15:42+01:00",
+ "checked_at": "2026-12-07T18:33+01:00",
  "summary": "24 OK, 3 WARN, 0 FAIL",
  "checks": [
   {
    "status": "OK",
    "check": "sito /",
-   "detail": "HTTP 200, 7864 byte"
+   "detail": "HTTP 200, 7884 byte"
   },
   {
    "status": "OK",
@@ -20,7 +20,7 @@
   {
    "status": "OK",
    "check": "sito /learn/",
-   "detail": "HTTP 200, 7246 byte"
+   "detail": "HTTP 200, 7652 byte"
   },
   {
    "status": "OK",
@@ -65,7 +65,7 @@
   {
    "status": "OK",
    "check": "Gumroad Prop Firm Manager",
-   "detail": "HTTP 200, 39642 byte"
+   "detail": "HTTP 200, 39644 byte"
   },
   {
    "status": "OK",
