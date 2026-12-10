@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-09T20:27+01:00",
+ "checked_at": "2026-12-10T22:21+01:00",
  "summary": "24 OK, 3 WARN, 0 FAIL",
  "checks": [
   {
@@ -70,7 +70,7 @@
   {
    "status": "OK",
    "check": "Gumroad Bundle",
-   "detail": "HTTP 200, 28811 byte"
+   "detail": "HTTP 200, 28813 byte"
   },
   {
    "status": "OK",
