@@ -1,11 +1,11 @@
 {
- "checked_at": "2026-12-13T21:22+01:00",
+ "checked_at": "2026-12-15T00:27+01:00",
  "summary": "24 OK, 3 WARN, 0 FAIL",
  "checks": [
   {
    "status": "OK",
    "check": "sito /",
-   "detail": "HTTP 200, 7884 byte"
+   "detail": "HTTP 200, 7918 byte"
   },
   {
    "status": "OK",
@@ -20,7 +20,7 @@
   {
    "status": "OK",
    "check": "sito /learn/",
-   "detail": "HTTP 200, 7652 byte"
+   "detail": "HTTP 200, 8075 byte"
   },
   {
    "status": "OK",
