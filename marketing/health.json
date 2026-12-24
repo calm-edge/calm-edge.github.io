@@ -1,5 +1,5 @@
 {
- "checked_at": "2026-12-23T13:41+01:00",
+ "checked_at": "2026-12-24T13:48+01:00",
  "summary": "24 OK, 3 WARN, 0 FAIL",
  "checks": [
   {
@@ -65,12 +65,12 @@
   {
    "status": "OK",
    "check": "Gumroad Prop Firm Manager",
-   "detail": "HTTP 200, 39681 byte"
+   "detail": "HTTP 200, 39679 byte"
   },
   {
    "status": "OK",
    "check": "Gumroad Bundle",
-   "detail": "HTTP 200, 28850 byte"
+   "detail": "HTTP 200, 28848 byte"
   },
   {
    "status": "OK",
